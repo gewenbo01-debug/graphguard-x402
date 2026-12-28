@@ -1,0 +1,34 @@
+{
+  "name": "graphguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms GraphQL, Apollo & Yoga Security Firewall catching query-depth/alias/batch DoS, exposed introspection, and unprotected admin mutations via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "graphguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "graphql",
+    "graphql-security",
+    "apollo",
+    "graphql-yoga",
+    "introspection",
+    "query-depth",
+    "alias-attack",
+    "bola",
+    "ai-agent-tools",
+    "claude-code-hook",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
