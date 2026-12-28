@@ -1,5 +1,7 @@
 # GraphGuard x402 · Deterministic GraphQL, Apollo & Yoga Security Firewall
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-graphguard-x402-71fda89e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-graphguard-x402-71fda89e)
+
 Zero-dependency `<5ms` firewall catching circular GraphQL query-depth DoS, alias/batching amplification, exposed production introspection & GraphiQL, field-suggestion leaks, and unguarded admin/billing mutations (`BOLA`/`BFLA`).
 
 ## Links
